@@ -220,3 +220,5 @@ __marimo__/
 *.tfstate
 *.tfstate.*
 *.tfplan
+# Built Hypothesis Engine fat jar (gitignored in the source-of-truth repo)
+/.LLMDD/tools/hypothesis-engine.jar
